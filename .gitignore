@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+pre_processing/hand_silhouette/
+pre_processing/hand_edge/
+pre_processing/hand_fingers/
+pre_processing/datasets/
+pre_processing/augmented_dataset/
+motion_filter/data/
+Published_Paper_Files/

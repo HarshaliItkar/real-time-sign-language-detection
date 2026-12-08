@@ -22,7 +22,7 @@ Use a Python environment with a webcam and install dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Once the source and trusted model weights are uploaded, run static recognition from the model directory:
+Run static recognition from the model directory using the included trusted model weights:
 ```bash
 cd model
 python static_prediction.py
@@ -40,5 +40,5 @@ The supplied static classifier defines 24 letters (A–Y excluding J); Z and num
 ## Credits
 Collaborative academic project. Harshali Itkar contributed to the project as a team member, including image preprocessing work. Credit remains with the original project contributors.
 
-## Upload status
-Documentation is available; source files and trained weights must be present before running the commands above.
+## Usage note
+Use a local webcam and a compatible Python environment. Runtime testing is still pending.
